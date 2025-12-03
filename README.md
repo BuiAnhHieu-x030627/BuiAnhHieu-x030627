@@ -1,16 +1,20 @@
-## Hi there 👋
+### Xin chào, mình là Bùi Anh Hiếu 👋
 
-<!--
-**BuiAnhHieu-x030627/BuiAnhHieu-x030627** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mình là một lập trình viên đam mê học hỏi và đang có ước mơ trở thành một developer chuyên nghiệp 
 
-Here are some ideas to get you started:
+- 🔭 Hiện đang học tập/làm việc tại: **Trường Đại Học Công Nghệ Thông Tin - ĐHQG TPHCM**
+- 🌱 Đang tìm hiểu sâu về: **Python, Đồ Họa Máy Tính, Xử lí âm thanh**
+- 🖼️ Sở thích: **Game, âm nhạc, vlog về đời sống và cà phê ☕**
+- 💬 Hỏi mình về: **Game, âm nhạc, Vũ Trụ hoặc Đồ họa**
+- 💪 Điểm mạnh: **Đam mê học hỏi, cải thiện code nếu có thể**
+- 📫 Liên hệ với mình qua: **anhhieu030627@gmail.com**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+#### 💻 Kỹ năng:
+- **Ngôn ngữ:** C++, Python
+- **Công cụ:** Git, VS Code
+
+#### 🧑‍🏫 Nhìn nhận chung về bản thân (Những thông tin sau có thể không đúng trong tương lai, mong mọi người nhìn nhận và bỏ qua nếu có thể):
+- Một lập trình viên chuyên nghiệp❎
+- Một người có hiểu biết sâu về cơ sở dữ liệu ❎
+- Một sinh viên với nhiều ước mơ, hoài bão, đang cố gắng cải thiện bản thân thông qua tri thức và code ✅
